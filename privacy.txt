@@ -2,7 +2,7 @@
 Privacy Policy for 2FA登録 (2FA Registration)
 
 English summary:
-2FA登録 (2FA Registration) shows your two-factor authentication (TOTP) codes on an Amazon Echo Show. It uses Login with Amazon only, with the scope profile:user_id. It does not collect your name, email address, or postal address. Your TOTP secrets are encrypted in your browser before they are stored. Access tokens are not stored on the server and expire in about one hour. You can delete your registered entries at any time. Operator: 米野 旭彦 (Meno Akihiko). Contact: dettiu@protonmail.com.
+2FA登録 (2FA Registration) shows your two-factor authentication (TOTP) codes on an Amazon Echo Show. It uses Login with Amazon only, with the scope profile:user_id. It does not collect your name, email address, or postal address. Your TOTP secrets are encrypted in your browser before they are stored. Access tokens are not stored on the server and expire in about one hour. You can delete your registered entries at any time. Operator: でっちう. Contact: dettiu@protonmail.com. Further operator details are disclosed promptly upon request.
 
 ---
 
@@ -34,8 +34,9 @@ Login with Amazon のアクセストークンは、ログイン中のブラウ�
 保存した情報を第三者に提供することはありません。法令に基づく場合を除きます。
 
 8. 運営者
-運営者：米野 旭彦（Meno Akihiko）
+運営者：でっちう
 連絡先：dettiu@protonmail.com
+運営者の詳細情報については、お問い合わせいただければ遅滞なく開示します。
 
 9. 本ポリシーの変更
 本ポリシーを変更する場合は、このページでお知らせします。
