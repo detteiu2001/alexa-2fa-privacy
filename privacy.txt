@@ -1,0 +1,43 @@
+2FA登録 プライバシーポリシー
+Privacy Policy for 2FA登録 (2FA Registration)
+
+English summary:
+2FA登録 (2FA Registration) shows your two-factor authentication (TOTP) codes on an Amazon Echo Show. It uses Login with Amazon only, with the scope profile:user_id. It does not collect your name, email address, or postal address. Your TOTP secrets are encrypted in your browser before they are stored. Access tokens are not stored on the server and expire in about one hour. You can delete your registered entries at any time. Operator: 米野 旭彦 (Meno Akihiko). Contact: dettiu@protonmail.com.
+
+---
+
+1. アプリについて
+「2FA登録」は、2段階認証（TOTP）のコードを Amazon Echo Show の画面に表示するためのアプリです。コードは音声で読み上げません。画面に表示するだけです。
+
+2. ログインについて
+ログインは Login with Amazon のみを使います。アプリ独自のアカウント（ID・パスワード）は作りません。
+要求する権限は profile:user_id のみです。Amazon のユーザーIDだけを受け取ります。
+名前、メールアドレス、住所は取得しません。
+
+3. 取得・保存する情報
+アプリが保存するのは、次のものだけです。
+- Login with Amazon のユーザーIDをハッシュ化したもの（誰の分かを見分けるためのキーとしてだけ使います）
+- 暗号化された2段階認証の秘密鍵
+- 表示に必要な発行元名とアカウント名（例：どのサービスのどのアカウントかを示す名前）
+
+4. 秘密鍵の扱い
+2段階認証の秘密鍵は、利用者のブラウザ内で暗号化してから保存します。サーバーには暗号文だけが保存されます。
+利用者のパスワードは存在しないため、アプリ側がパスワードを保存することはありません。
+
+5. アクセストークンについて
+Login with Amazon のアクセストークンは、ログイン中のブラウザのタブの中だけに置きます。サーバーには保存しません。アクセストークンは約1時間で有効期限が切れます。
+
+6. 情報の削除
+利用者は、登録した2段階認証の項目をいつでも自分で削除できます。項目を削除すると、その項目の暗号文も削除されます。アプリ独自のアカウントが存在しないため、アカウント削除の手続きはありません。Login with Amazon 側の連携解除は、Amazon の設定から行ってください。
+
+7. 第三者への提供
+保存した情報を第三者に提供することはありません。法令に基づく場合を除きます。
+
+8. 運営者
+運営者：米野 旭彦（Meno Akihiko）
+連絡先：dettiu@protonmail.com
+
+9. 本ポリシーの変更
+本ポリシーを変更する場合は、このページでお知らせします。
+
+制定日：2026年12月18日
